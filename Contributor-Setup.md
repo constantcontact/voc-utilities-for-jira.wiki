@@ -4,7 +4,7 @@ Follow the first few steps in this tutorial to install and run the Atlassian Plu
 If on a Mac (El Capitan) add the following to ~.bach_profile to create the $JAVA_HOME system variable. Test it with  echo $JAVA_HOME in terminal.
 
 ```markdown
-`export JAVA_HOME="$(/usr/libexec/java_home)"`
+export JAVA_HOME="$(/usr/libexec/java_home)"
 ```
 Fork repository each of the repositories in the table above from the qa-selenium org in github and clone your fork locally.
 Create a folder in your home directory to clone each of these projects into (e.g. ~./ctct_jira_utilities).
