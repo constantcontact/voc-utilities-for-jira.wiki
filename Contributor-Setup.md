@@ -1,29 +1,29 @@
 Contributor Setup
 
-* Follow the first few steps in this tutorial to install and run the Atlassian Plugin SDK https://developer.atlassian.com/display/DOCS/Set+up+the+Atlassian+Plugin+SDK+and+Build+a+Projecthttp://blogs.atlassian.com/2012/11/introducing-atlassian-plugin-sdk-4-1-the-ultimate-edition/
-** If on a Mac (El Capitan) add the following to ~.bach_profile to create the $JAVA_HOME system variable. Test it with  echo $JAVA_HOME in terminal.
+- Follow the first few steps in this tutorial to install and run the Atlassian Plugin SDK https://developer.atlassian.com/display/DOCS/Set+up+the+Atlassian+Plugin+SDK+and+Build+a+Projecthttp://blogs.atlassian.com/2012/11/introducing-atlassian-plugin-sdk-4-1-the-ultimate-edition/
+-- If on a Mac (El Capitan) add the following to ~.bach_profile to create the $JAVA_HOME system variable. Test it with  echo $JAVA_HOME in terminal.
 
 ```markdown
 export JAVA_HOME="$(/usr/libexec/java_home)"
 ```
-* Fork repository each of the repositories in the table above from the qa-selenium org in github and clone your fork locally.
+- Fork repository each of the repositories in the table above from the qa-selenium org in github and clone your fork locally.
 Create a folder in your home directory to clone each of these projects into (e.g. ~./ctct_jira_utilities).
-* If you want to pull from the constantcontact repo and push to your fork, then edit your local repo's .git/config to have this for the [remote "origin"] section
+- If you want to pull from the constantcontact repo and push to your fork, then edit your local repo's .git/config to have this for the [remote "origin"] section
 ```markdown
 url = git@github.roving.com:constantcontact/voc-utilities-for-jira.git
 fetch = +refs/heads/*:refs/remotes/origin/*
 pushurl = ssh://git@github.roving.com:your-user-name-here/voc-utilities-for-jira.git
 push = refs/heads/*:refs/heads/*
 ```
-* git checkout development (or whatever branch you're working on)
-* If you'll be working in eclipse
-** Run `atlas-mvn eclipse:eclipse` from the project folder to prepare the project for the eclipse IDE
-** Import the repo's directory into eclipse as an existing maven project
-** If you have an existing apache maven installed on your machine with a conf/settings.xml file which points to Artifactory (e.g. for working on other CTCT projects like QE TAF), then place another apache maven with a default settings.xml file in a separate location and ensure your eclipse > Window > preferences and your maven build run configuration are set to use this other apache maven.
-** Do a maven build of this project in eclipse. If you see an error message about "Updating Maven Project". Unsupported IClasspathEntry kind=4 then follow the instructions here.
-* From the cloned project directory, run `atlas-run` to start a local instancehttp://localhost:2990/jira/secure/Dashboard.jspa
-* To load new code from within the JIRA instance (instead of packaging and uploading a new jar), usehttp://localhost:2990/jira/plugins/servlet/fastdev
-* Atlassian Wired Test Framework:https://developer.atlassian.com/display/DOCS/Run+Wired+Tests+with+the+Plugin+Test+Console
-* This might not be necessary: Build https://bitbucket.org/atlassian/user-compatibility-jira with maven 3, if you need to update the binary in https://github.roving.com/ES/ctct-utilities-for-jira/tree/development/lib
-* When building the plugin, run `atlas-clean`, `atlas-compile`, `atlas-package`. This packages the lib jar classes inside the plugin.
-** Note: `atlas-clean` will reset your local JIRA instance's data.
+- git checkout development (or whatever branch you're working on)
+- If you'll be working in eclipse
+-- Run `atlas-mvn eclipse:eclipse` from the project folder to prepare the project for the eclipse IDE
+-- Import the repo's directory into eclipse as an existing maven project
+-- If you have an existing apache maven installed on your machine with a conf/settings.xml file which points to Artifactory (e.g. for working on other CTCT projects like QE TAF), then place another apache maven with a default settings.xml file in a separate location and ensure your eclipse > Window > preferences and your maven build run configuration are set to use this other apache maven.
+-- Do a maven build of this project in eclipse. If you see an error message about "Updating Maven Project". Unsupported IClasspathEntry kind=4 then follow the instructions here.
+- From the cloned project directory, run `atlas-run` to start a local instancehttp://localhost:2990/jira/secure/Dashboard.jspa
+- To load new code from within the JIRA instance (instead of packaging and uploading a new jar), usehttp://localhost:2990/jira/plugins/servlet/fastdev
+- Atlassian Wired Test Framework:https://developer.atlassian.com/display/DOCS/Run+Wired+Tests+with+the+Plugin+Test+Console
+- This might not be necessary: Build https://bitbucket.org/atlassian/user-compatibility-jira with maven 3, if you need to update the binary in https://github.roving.com/ES/ctct-utilities-for-jira/tree/development/lib
+- When building the plugin, run `atlas-clean`, `atlas-compile`, `atlas-package`. This packages the lib jar classes inside the plugin.
+-- Note: `atlas-clean` will reset your local JIRA instance's data.
