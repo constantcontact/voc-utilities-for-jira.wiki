@@ -15,8 +15,8 @@ fetch = +refs/heads/*:refs/remotes/origin/*
 pushurl = ssh://git@github.roving.com:your-user-name-here/voc-utilities-for-jira.git
 push = refs/heads/*:refs/heads/*
 ```
-*git checkout development (or whatever branch you're working on)
-*If you'll be working in eclipse
+* git checkout development (or whatever branch you're working on)
+* If you'll be working in eclipse
 ** Run `atlas-mvn eclipse:eclipse` from the project folder to prepare the project for the eclipse IDE
 ** Import the repo's directory into eclipse as an existing maven project
 ** If you have an existing apache maven installed on your machine with a conf/settings.xml file which points to Artifactory (e.g. for working on other CTCT projects like QE TAF), then place another apache maven with a default settings.xml file in a separate location and ensure your eclipse > Window > preferences and your maven build run configuration are set to use this other apache maven.
