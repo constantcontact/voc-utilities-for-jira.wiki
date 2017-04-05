@@ -55,3 +55,6 @@ atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
 ## Generate saved data
 Generating saved data in your local database that survives `atlas-clean` to seed your local database.
 - Create and use test data: https://developer.atlassian.com/docs/getting-started/writing-and-running-plugin-tests/create-test-data-and-a-test-fixture
+
+## Memcache
+This plugin uses memcache for the gadget rendering.
