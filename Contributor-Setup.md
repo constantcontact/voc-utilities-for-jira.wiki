@@ -48,4 +48,6 @@ atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
 - In your IDE, run the Debug configuration to listen on localhost port 5005 for your project name with a Standard (Socket Attached) connection type.
 - Browse to Jira `https://_<yourhostname>_:2990/jira`
 
-## Generate saved data in your local database that survives `atlas-clean`
+## Generate saved data
+Generating saved data in your local database that survives `atlas-clean` to seed your local database.
+- Create and use test data: https://developer.atlassian.com/docs/getting-started/writing-and-running-plugin-tests/create-test-data-and-a-test-fixture
