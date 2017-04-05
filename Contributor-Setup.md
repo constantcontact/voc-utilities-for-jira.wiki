@@ -8,7 +8,7 @@ brew update
 brew cask install java
 ```
 
-  - If on a Mac (El Capitan) add the following to ~.bach_profile to create the $JAVA_HOME system variable. Test it with  echo $JAVA_HOME in terminal.
+  - If on a Mac (El Capitan or later) add the following to ~.bach_profile to create the $JAVA_HOME system variable. Test it with  echo $JAVA_HOME in terminal.
 
 ```markdown
 export JAVA_HOME="$(/usr/libexec/java_home)"
