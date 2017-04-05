@@ -34,3 +34,8 @@ push = refs/heads/*:refs/heads/*
 - This might not be necessary: Build https://bitbucket.org/atlassian/user-compatibility-jira with maven 3, if you need to update the binary in https://github.roving.com/ES/ctct-utilities-for-jira/tree/development/lib
 - When building the plugin, run `atlas-clean`, `atlas-compile`, `atlas-package`. This packages the lib jar classes inside the plugin.
   - Note: `atlas-clean` will reset your local JIRA instance's data.
+- Launch local Jira in debug mode
+```markdown
+atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
+```
+  -- This will pause once the listening port 5005 is broadcast, so you can connect for remote debugging from your IDE
