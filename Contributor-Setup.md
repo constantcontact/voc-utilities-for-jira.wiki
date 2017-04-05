@@ -27,9 +27,11 @@ push = refs/heads/*:refs/heads/*
   - Run `atlas-mvn eclipse:eclipse` from the project folder to prepare the project for the eclipse IDE
   - Import the repo's directory into eclipse as an existing maven project
   - If you have an existing apache maven installed on your machine with a conf/settings.xml file which points to Artifactory (e.g. for working on other CTCT projects like QE TAF), then place another apache maven with a default settings.xml file in a separate location and ensure your eclipse > Window > preferences and your maven build run configuration are set to use this other apache maven.
+
 ### Running Jira Locally
 - From the cloned project directory, run `atlas-run` to start a local instance http://localhost:2990/jira/secure/Dashboard.jspa or `https://_<yourhostname>_:2990/jira`
-- To load new code from within the JIRA instance (instead of packaging and uploading a new jar), open an new terminal window to the project location and run `atlas-package`. Jira "QuickReload" will detect the new jar and automatically update your running instance locally.
+- Install Jira Agile from the "Agile" menu item (if no drop-down menu for Agile) by clicking "Agile" on the Jira menu bar. The installation will prompt you for Atlassian account information. Enter your http://my.atlassian.com credentials (create a new one from that site if you don't already have an account). This will generate and install a trial license to develop with.
+- To reload new code from within the JIRA instance (instead of packaging and uploading a new jar), open an new terminal window to the project location and run `atlas-package`. Jira "QuickReload" will detect the new jar and automatically update your running instance locally.
   - Note: The property enableQuickReload is set in pom.xml and supersedes FastDev and FastdevCli methods. 
 - Atlassian Wired Test Framework: https://developer.atlassian.com/display/DOCS/Run+Wired+Tests+with+the+Plugin+Test+Console
 - When building the plugin, run `atlas-clean`, `atlas-compile`, `atlas-package`. This packages the lib jar classes inside the plugin.
