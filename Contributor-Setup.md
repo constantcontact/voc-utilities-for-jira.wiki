@@ -34,6 +34,7 @@ push = refs/heads/*:refs/heads/*
 - To reload new code from within the JIRA instance (instead of packaging and uploading a new jar), open an new terminal window to the project location and run `atlas-package`. Jira "QuickReload" will detect the new jar and automatically update your running instance locally.
   - Note: The property enableQuickReload is set in pom.xml and supersedes FastDev and FastdevCli methods. 
 - Atlassian Wired Test Framework: https://developer.atlassian.com/display/DOCS/Run+Wired+Tests+with+the+Plugin+Test+Console
+- Use Ctrl+D in the terminal window Jira is running from to gracefully shut down Jira (Ctrl+C if need to force down).
 - When building the plugin, run `atlas-clean`, `atlas-compile`, `atlas-package`. This packages the lib jar classes inside the plugin.
   - Note: `atlas-clean` will reset your local JIRA instance's data.
 
