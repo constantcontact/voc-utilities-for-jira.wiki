@@ -1,7 +1,8 @@
 ## Setting Up Development Environment
 ### Initial Setup
 - Follow the first few steps in this tutorial to install and run the Atlassian Plugin SDK https://developer.atlassian.com/display/DOCS/Set+up+the+Atlassian+Plugin+SDK+and+Build+a+Project http://blogs.atlassian.com/2012/11/introducing-atlassian-plugin-sdk-4-1-the-ultimate-edition/
-  - If java not installed (Mac) - install brew <a href:" https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project/install-the-atlassian-sdk-on-a-linux-or-mac-system">here</a> if not installed.
+  - If java not installed (Mac)
+  - Install brew <a href:" https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project/install-the-atlassian-sdk-on-a-linux-or-mac-system">here</a> if not installed.
 
 ```markdown
 brew update
