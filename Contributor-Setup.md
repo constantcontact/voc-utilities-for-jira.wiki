@@ -1,7 +1,14 @@
 ## Setting Up Development Environment
 
 - Follow the first few steps in this tutorial to install and run the Atlassian Plugin SDK https://developer.atlassian.com/display/DOCS/Set+up+the+Atlassian+Plugin+SDK+and+Build+a+Project http://blogs.atlassian.com/2012/11/introducing-atlassian-plugin-sdk-4-1-the-ultimate-edition/
- - If on a Mac (El Capitan) add the following to ~.bach_profile to create the $JAVA_HOME system variable. Test it with  echo $JAVA_HOME in terminal.
+  - If java not installed (Mac)
+
+```markdown
+brew update
+brew cask install java
+```
+
+  - If on a Mac (El Capitan) add the following to ~.bach_profile to create the $JAVA_HOME system variable. Test it with  echo $JAVA_HOME in terminal.
 
 ```markdown
 export JAVA_HOME="$(/usr/libexec/java_home)"
