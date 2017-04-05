@@ -34,6 +34,8 @@ push = refs/heads/*:refs/heads/*
 - Atlassian Wired Test Framework: https://developer.atlassian.com/display/DOCS/Run+Wired+Tests+with+the+Plugin+Test+Console
 - When building the plugin, run `atlas-clean`, `atlas-compile`, `atlas-package`. This packages the lib jar classes inside the plugin.
   - Note: `atlas-clean` will reset your local JIRA instance's data.
+
+### Remote Debugging
 - Launch local Jira in debug mode
 ```markdown
 atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
