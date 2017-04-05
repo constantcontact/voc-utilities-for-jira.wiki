@@ -30,7 +30,7 @@ push = refs/heads/*:refs/heads/*
   - If you have an existing apache maven installed on your machine with a conf/settings.xml file which points to Artifactory (e.g. for working on other CTCT projects like QE TAF), then place another apache maven with a default settings.xml file in a separate location and ensure your eclipse > Window > preferences and your maven build run configuration are set to use this other apache maven.
 
 ### Running Jira Locally
-- From the cloned project directory, run `atlas-run` to start a local instance http://localhost:2990/jira/secure/Dashboard.jspa or `https://_<yourhostname>_:2990/jira`
+- From the cloned project directory, run `atlas-run` to start a local instance `http://localhost:2990/jira` or `http://_<yourhostname>_:2990/jira`
 - Log in as admin:admin
 - Install Jira Agile from the "Agile" menu item (if no drop-down menu for Agile) by clicking "Agile" on the Jira menu bar. The installation will prompt you for Atlassian account information. Enter your http://my.atlassian.com credentials (create a new one from that site if you don't already have an account). This will generate and install a trial license to develop with.
 - To reload new code from within the JIRA instance (instead of packaging and uploading a new jar), open an new terminal window to the project location and run `atlas-package`. Jira "QuickReload" will detect the new jar and automatically update your running instance locally.
@@ -47,7 +47,7 @@ atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
 ```
   - This will pause once the listening port 5005 is broadcast, so you can connect for remote debugging from your IDE
 - In your IDE, run the Debug configuration to listen on localhost port 5005 for your project name with a Standard (Socket Attached) connection type.
-- Browse to Jira `https://_<yourhostname>_:2990/jira`
+- Browse to Jira `http://localhost:2990/jira` or `http://_<yourhostname>_:2990/jira`
 
 ## Generate saved data
 Generating saved data in your local database that survives `atlas-clean` to seed your local database.
