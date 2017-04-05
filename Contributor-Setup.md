@@ -1,5 +1,5 @@
 ## Setting Up Development Environment
-
+### Initial Setup
 - Follow the first few steps in this tutorial to install and run the Atlassian Plugin SDK https://developer.atlassian.com/display/DOCS/Set+up+the+Atlassian+Plugin+SDK+and+Build+a+Project http://blogs.atlassian.com/2012/11/introducing-atlassian-plugin-sdk-4-1-the-ultimate-edition/
   - If java not installed (Mac)
 
@@ -27,8 +27,8 @@ push = refs/heads/*:refs/heads/*
   - Run `atlas-mvn eclipse:eclipse` from the project folder to prepare the project for the eclipse IDE
   - Import the repo's directory into eclipse as an existing maven project
   - If you have an existing apache maven installed on your machine with a conf/settings.xml file which points to Artifactory (e.g. for working on other CTCT projects like QE TAF), then place another apache maven with a default settings.xml file in a separate location and ensure your eclipse > Window > preferences and your maven build run configuration are set to use this other apache maven.
-  - Do a maven build of this project in eclipse. If you see an error message about "Updating Maven Project". Unsupported IClasspathEntry kind=4 then follow the instructions here.
-- From the cloned project directory, run `atlas-run` to start a local instance http://localhost:2990/jira/secure/Dashboard.jspa
+### Running Jira Locally
+- From the cloned project directory, run `atlas-run` to start a local instance http://localhost:2990/jira/secure/Dashboard.jspa or `https://_<yourhostname>_:2990/jira`
 - To load new code from within the JIRA instance (instead of packaging and uploading a new jar), open an new terminal window to the project location and run `atlas-package`. Jira "QuickReload" will detect the new jar and automatically update your running instance locally.
   - Note: The property enableQuickReload is set in pom.xml and supersedes FastDev and FastdevCli methods. 
 - Atlassian Wired Test Framework: https://developer.atlassian.com/display/DOCS/Run+Wired+Tests+with+the+Plugin+Test+Console
