@@ -33,6 +33,8 @@ push = refs/heads/*:refs/heads/*
 - From the cloned project directory, run `atlas-run` to start a local instance `http://localhost:2990/jira` or `http://_<yourhostname>_:2990/jira`
 - Log in as admin:admin
 - Install Jira Agile from the "Agile" menu item (if no drop-down menu for Agile) by clicking "Agile" on the Jira menu bar. The installation will prompt you for Atlassian account information. Enter your http://my.atlassian.com credentials (create a new one from that site if you don't already have an account). This will generate and install a trial license to develop with.
+  - This will add the Issue Types Bug, Improvement, and New Feature
+- Add the Issue Type "Support Request" from http://localhost:2990/jira/secure/admin/ViewIssueTypes.jspa
 - To reload new code from within the JIRA instance (instead of packaging and uploading a new jar), open an new terminal window to the project location and run `atlas-package`. Jira "QuickReload" will detect the new jar and automatically update your running instance locally.
   - Note: The property enableQuickReload is set in pom.xml and supersedes FastDev and FastdevCli methods. 
 - Atlassian Wired Test Framework: https://developer.atlassian.com/display/DOCS/Run+Wired+Tests+with+the+Plugin+Test+Console
