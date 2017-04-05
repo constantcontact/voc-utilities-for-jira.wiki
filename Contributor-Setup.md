@@ -44,6 +44,7 @@ push = refs/heads/*:refs/heads/*
 atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
 ```
   - This will pause once the listening port 5005 is broadcast, so you can connect for remote debugging from your IDE
+- In your IDE, run the Debug configuration to listen on localhost port 5005 for your project name with a Standard (Socket Attached) connection type.
 - Browse to Jira `https://_<yourhostname>_:2990/jira`
 
 ## Generate saved data in your local database that survives `atlas-clean`
