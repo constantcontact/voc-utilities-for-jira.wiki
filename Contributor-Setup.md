@@ -58,6 +58,17 @@ atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
 ## Generate saved data
 Generating saved data in your local database that survives `atlas-clean` to seed your local database.
 - Create and use test data: https://developer.atlassian.com/docs/getting-started/writing-and-running-plugin-tests/create-test-data-and-a-test-fixture
+  - Run Jira from the project folder `atlas-run` (or see debug mode above) and create sample data baseline
+  - Stop Jira Ctrl+D
+  - Create zip file of the test data `atlas-create-home-zip`
+  - Copy zip to test resource folder `cp target/jira/generated-test-resources.zip src/test/resources`
+- Use this data in the pom.xml file
+```markdown
+<configuration>
+    <productVersion>${jira.version}</productVersion>
+    <productDataVersion>${jira.version}</productDataVersion>					                                          
+    <productDataPath>${basedir}/src/test/resources/generated-test-resources.zip</productDataPath>
+```
 
 ## Memcache
 This plugin uses memcache for the gadget rendering.
