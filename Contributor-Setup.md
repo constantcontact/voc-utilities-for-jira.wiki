@@ -78,5 +78,6 @@ This plugin uses memcache for the gadget rendering (see http://memcached.org). T
   - run server `/usr/local/opt/memcached/bin/memcached`
   - test server: connect `telnet localhost 11211`, `status`, `quit`
 ### Memcached Client
-- Configure your server in CachPool.java getHost(final String host) //TODO: externalize the host:port parameters
+- Configure your server in CachePool.java getHost(final String host)
+  - //TODO: externalize the host:port parameters
 - If runtime error "java.lang.ClassNotFoundException: net.spy.memcached.MemcachedClient" then `atlas-clean` and `atlas-package` to reload the client into the project jar.
