@@ -71,4 +71,4 @@ Generating saved data in your local database that survives `atlas-clean` to seed
 ```
 
 ## Memcache
-This plugin uses memcache for the gadget rendering.
+This plugin uses memcache for the gadget rendering. This requires the spymemcached client and memcache server(s) to be reachable.
