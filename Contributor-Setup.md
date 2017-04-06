@@ -75,7 +75,7 @@ This plugin uses memcache for the gadget rendering (see http://memcached.org). T
 ### Memcached Server
 - To run a local memcached server
   - install server `brew install memcached`
-  - run server `/usr/local/opt/memcached/bin/memcached`
+  - run server `/usr/local/opt/memcached/bin/memcached` (alternatively `brew services start memcached` to launch and restart at login)
   - test server: connect `telnet localhost 11211`, `status`, `quit`
 ### Memcached Client
 - Configure your server in CachePool.java getHost(final String host)
