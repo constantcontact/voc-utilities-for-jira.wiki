@@ -71,5 +71,5 @@ Generating saved data in your local database that survives `atlas-clean` to seed
 ```
 
 ## Memcache
-This plugin uses memcache for the gadget rendering. This requires the spymemcached client and memcache server(s) to be reachable.
+This plugin uses memcache for the gadget rendering (see http://memcached.org). This requires the spymemcached client and memcache server(s) to be reachable.
 - If error "java.lang.ClassNotFoundException: net.spy.memcached.MemcachedClient" then `atlas-clean` and `atlas-package` to reload the client into the project jar.
