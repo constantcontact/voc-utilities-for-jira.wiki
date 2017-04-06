@@ -1,7 +1,8 @@
 ## Setting Up Development Environment
 ### Initial Setup
 - Follow the first few steps in this tutorial to install and run the Atlassian Plugin SDK https://developer.atlassian.com/display/DOCS/Set+up+the+Atlassian+Plugin+SDK+and+Build+a+Project http://blogs.atlassian.com/2012/11/introducing-atlassian-plugin-sdk-4-1-the-ultimate-edition/
-- If you need an app installer... https://developer.atlassian.com/docs/getting-started/downloads
+  - If you need an app installer... https://developer.atlassian.com/docs/getting-started/downloads
+  - Verify installation with `atlas-version` and run `atlas-mvn eclipse:eclipse`
 - If java not installed (Mac)
   - Install brew if not installed: https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project/install-the-atlassian-sdk-on-a-linux-or-mac-system
 
