@@ -70,6 +70,13 @@ Generating saved data in your local database that survives `atlas-clean` to seed
     <productDataPath>${basedir}/src/test/resources/generated-test-resources.zip</productDataPath>
 ```
 
-## Memcache
+## Memcached
 This plugin uses memcache for the gadget rendering (see http://memcached.org). This requires the spymemcached client and memcache server(s) to be reachable.
-- If error "java.lang.ClassNotFoundException: net.spy.memcached.MemcachedClient" then `atlas-clean` and `atlas-package` to reload the client into the project jar.
+### Memcached Server
+- To run a local memcached server
+  - install server `brew install memcached'
+  - run server `/usr/local/opt/memcached/bin/memcached`
+  - test server: connect `telnet localhost 11211`, `status`, `quit`
+### Memcached Client
+- Configure your server in CachPool.java getHost(final String host) //TODO: externalize the host:port parameters
+- If runtime error "java.lang.ClassNotFoundException: net.spy.memcached.MemcachedClient" then `atlas-clean` and `atlas-package` to reload the client into the project jar.
