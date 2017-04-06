@@ -74,7 +74,7 @@ Generating saved data in your local database that survives `atlas-clean` to seed
 This plugin uses memcache for the gadget rendering (see http://memcached.org). This requires the spymemcached client and memcache server(s) to be reachable.
 ### Memcached Server
 - To run a local memcached server
-  - install server `brew install memcached'
+  - install server `brew install memcached`
   - run server `/usr/local/opt/memcached/bin/memcached`
   - test server: connect `telnet localhost 11211`, `status`, `quit`
 ### Memcached Client
