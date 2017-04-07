@@ -1,2 +1,26 @@
+
+# VOC Volume Configuration
 ## Administration
 Click the "**VOC Volume**" link on the System Administration "Add-on" tab to view the **VOC Volume Configuaration**" page. This page visualized the required VOC number fields, "VOC Severity" custom field (option to create) and VOC Guidance web panel banner labels (checkbox to update).
+- Click Save at the bottom to submit any of the changes here.
+
+### Scope
+- [] Enable "VOC Volume" and "VOC Issue Guidance" web panels in issues linked to Support Requests.
+- Add "VOC issueType JQL" to limit the issues web panels can appear, for example...
+```markdown
+issuetype in (Defect,Bug,Story)
+```
+- Add "Product Delivery JQL" to limit the projects that will display web panels, for example...
+```markdown
+category in ("core applications","internal applications")
+```
+
+### Custom Fields
+- View all the customer stracking Number fields, and VOC Volume guidance level sentiment select field
+
+### Banner Labels
+- Tune the text that appears in the banner labels for (High, Medium, Low)
+
+### VOC Severity
+- Confirm (optionally create) the "VOC Severity" select list field and it's list values.
+
