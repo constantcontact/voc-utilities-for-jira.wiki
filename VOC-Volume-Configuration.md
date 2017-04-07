@@ -10,6 +10,7 @@ Click the "**VOC Volume**" link on the System Administration "Add-on" tab to vie
 ```markdown
 issuetype in (Defect,Bug,Story)
 ```
+![Scope](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Scope.png)
 - Add "Product Delivery JQL" to limit the projects that will display web panels, for example...
 ```markdown
 category in ("core applications","internal applications")
@@ -17,6 +18,7 @@ category in ("core applications","internal applications")
 
 ### Custom Fields
 - View all the customer stracking Number fields, and VOC Volume guidance level sentiment select field
+![Custom Fields](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Red.png)
 
 ### Banner Labels
 - Tune the text that appears in the banner labels for (High, Medium, Low)
@@ -24,4 +26,5 @@ category in ("core applications","internal applications")
 
 ### VOC Severity
 - Confirm (optionally [] create) the "VOC Severity" select list field and it's list values.
-
+![VOC Severity - Red](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Red.png)
+![VOC Severity - Green](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Green.png)
