@@ -6,11 +6,11 @@ Click the "**VOC Volume**" link on the System Administration "Add-on" tab to vie
 
 ### Scope
 - [] Enable "VOC Volume" and "VOC Issue Guidance" web panels in issues linked to Support Requests.
+![Scope](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Scope.png)
 - Add "VOC issueType JQL" to limit the issues web panels can appear, for example...
 ```markdown
 issuetype in (Defect,Bug,Story)
 ```
-![Scope](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Scope.png)
 - Add "Product Delivery JQL" to limit the projects that will display web panels, for example...
 ```markdown
 category in ("core applications","internal applications")
