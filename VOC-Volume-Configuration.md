@@ -20,6 +20,7 @@ category in ("core applications","internal applications")
 
 ### Banner Labels
 - Tune the text that appears in the banner labels for (High, Medium, Low)
+![Banner Labels](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Banner%20Labels.png)
 
 ### VOC Severity
 - Confirm (optionally [] create) the "VOC Severity" select list field and it's list values.
