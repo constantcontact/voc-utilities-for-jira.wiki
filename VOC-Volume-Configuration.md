@@ -2,7 +2,7 @@
 
 ## Administration
 Click the "**VOC Volume**" link on the System Administration "Add-on" tab to view the **VOC Volume Configuaration**" page. This page visualized the required VOC number fields, "VOC Severity" custom field (option to create) and VOC Guidance web panel banner labels (checkbox to update).
-- Click Save at the bottom to submit any of the changes here.
+- Click Save at the bottom of the configuration page to submit any of the changes here.
 
 ### Scope
 - [] Enable "VOC Volume" and "VOC Issue Guidance" web panels in issues linked to Support Requests.
