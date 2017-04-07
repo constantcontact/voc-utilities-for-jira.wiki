@@ -1,4 +1,4 @@
-
+![VOC Volume](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/voc-72.png)
 # VOC Volume Configuration
 ## Administration
 Click the "**VOC Volume**" link on the System Administration "Add-on" tab to view the **VOC Volume Configuaration**" page. This page visualized the required VOC number fields, "VOC Severity" custom field (option to create) and VOC Guidance web panel banner labels (checkbox to update).
