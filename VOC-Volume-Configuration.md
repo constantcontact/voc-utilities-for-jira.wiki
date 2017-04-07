@@ -26,5 +26,7 @@ category in ("core applications","internal applications")
 
 ### VOC Severity
 - Confirm (optionally [] create) the "VOC Severity" select list field and it's list values.
+  - Before the field exists (click Create to create this field on the next Save)
 ![VOC Severity - Red](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Red.png)
+  - After the field is created
 ![VOC Severity - Green](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Green.png)
