@@ -22,5 +22,5 @@ category in ("core applications","internal applications")
 - Tune the text that appears in the banner labels for (High, Medium, Low)
 
 ### VOC Severity
-- Confirm (optionally create) the "VOC Severity" select list field and it's list values.
+- Confirm (optionally [] create) the "VOC Severity" select list field and it's list values.
 
