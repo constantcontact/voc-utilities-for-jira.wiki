@@ -8,6 +8,8 @@ Customer Facing and WIP (work in progress) Defects are best prevented by writing
 
 ### Defect Workflow
 
+## VOC Issue Guidance
+
 ### Defect Priority Classification
 
 ### VOC Severity Classification
