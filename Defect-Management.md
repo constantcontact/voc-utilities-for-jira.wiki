@@ -19,7 +19,10 @@ Customer Facing and WIP (work in progress) Defects are best prevented by writing
 ## Defect Measurements
 ### Defect Counts And Trends Gadget
 The "Defect Counts and Trends" JIRA Dashboard Gadget visualizes the customer facing, customer found, and escaping defects, both total and business critical. The scope of months can be set to relative (time of rendering looking back n months) or absolute (start and end dates).
-<!-- image -->
+
+These charts illustrate the escaping defects monthly. This example shows a 2 year trend of continuous improvement.
+![2 Year Trend](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Charts%202%20Year%20Trend.png)
+
 This pair of charts focuses on the Customer Found (bottom two colors combined) represented in the black line chart on top and its trend line. Business Critical (pink bar charts) include all defects with Priority in (Blocker, Critical, High) and Severity in (Unusable, Painful, Annoying).
 Each data value is clickable with a URL to run the matching JQL query in the Issue Navigator in a new tab. This allows drilling into and further analyzing the resulting data. The trend line legend indicates the increase (red) or decrease (green) in net defect count month over month, and provides the r2 value as a % of confidence the trend will continue (0 is no confidence, 1 is 100% confidence, and .50 is 50% confident. This is the measure of variability from the trend line slope. 
 
