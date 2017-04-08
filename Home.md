@@ -1,3 +1,4 @@
+![Voice Of the Customer](https://github.com/constantcontact/voc-utilities-for-jira/blob/branding/wiki/img/voc-72.png)
 # VOICE OF THE CUSTOMER
 
 Welcome to the voc-utilities-for-jira wiki!
