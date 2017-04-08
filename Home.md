@@ -1,4 +1,4 @@
-![Voice Of the Customer](https://github.com/constantcontact/voc-utilities-for-jira/blob/branding/wiki/img/voc-72.png)
+![Voice Of the Customer](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/voc-72.png)
 # VOICE OF THE CUSTOMER
 
 Welcome to the voc-utilities-for-jira wiki!
@@ -14,3 +14,5 @@ These charts illustrate the escaping defects monthly. This example shows a 2 yea
 ## Defect Density: Total Aging By Horizon
 This chart illustrates the created v.s. Resolved monthly for each of (current months, 6 month horizon, and over 6 months). This example shows a 2 year trend of continuous improvement.
 ![2 Year Trend](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Created%202%20Year%20Trend.png)
+
+![Defect Aging Chart](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/voc-72.png)
