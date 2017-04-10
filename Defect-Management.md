@@ -52,11 +52,11 @@ VOC (Voice of the Customer) tracking is managed by Tier 3 Customer Operations an
 
 
 >Several chart gadgets that come with JIRA Agile can help visualize these trends. Use a filter for your project defects in each chart gadget. 
-1. The "Average Age Chart" gadget displays the average number of days issues have been unresolved.
-2. The "Created vs. Resolved Chart" gadget shows created and resolved lines over time, colorizing the lines and
+>1. The "Average Age Chart" gadget displays the average number of days issues have been unresolved.
+>2. The "Created vs. Resolved Chart" gadget shows created and resolved lines over time, colorizing the lines and
 areas between the lines, and also provide a net sum of adds (+/).
 This chart also includes an optional line plot
 of unresolved trend an a separate area.
-3. The "Resolution Time" chart gadget illustrates elapsed time between created and resolved.
-4. The "Time to First Response" chart gadget illustrates the number of hours taken to respond to issues.
+>3. The "Resolution Time" chart gadget illustrates elapsed time between created and resolved.
+>4. The "Time to First Response" chart gadget illustrates the number of hours taken to respond to issues.
 
