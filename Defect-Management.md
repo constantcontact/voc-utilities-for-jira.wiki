@@ -13,8 +13,24 @@ Customer Facing and WIP (work in progress) Defects are best prevented by writing
 ### Defect Priority Classification
 
 ### VOC Severity Classification
+Impact (or anticipated impact) to the Customer. Please review and adjust this Defect Severity Classification as appropriate
+during defect triage, such that the business criticality is accurate.
+Unusable: The defect affects critical functionality or critical data. It does not have a workaround. Example:
+Unsuccessful login, complete failure of a feature.
+- **Painful**: The defect affects major functionality or major data. It has a workaround but is not obvious and is difficult. Example: A feature is not functional from one module but the task is doable if 10 complicated indirect steps are
+followed in another module/s.
+- **Annoying**: The defect affects minor functionality or noncritical
+data. It has an easy workaround. Example: A minor
+feature that is not functional in one module but the same task is easily doable from another module.
+- **Polish**: The defect does not affect functionality or data. It does not even need a workaround. It does not impact
+productivity or efficiency. It is merely an inconvenience. Example: Petty layout discrepancies, spelling/grammatical
+errors, making an error message more friendly.
+- **Enhancement**: Customer is requesting
+- **None**:(default) Not specified
 
 ### Weighted Priority
+Combining Priority and Severity results in balancing the priority risk to the team and the impact to the customer.
+![weighted priority](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/weigted%20priority%20legend.png)
 
 ## Defect Measurements
 ### Defect Counts And Trends Gadget
