@@ -13,13 +13,13 @@ brew cask install java
 
   - If on a Mac (El Capitan or later) add the following to ~.bach_profile to create the $JAVA_HOME system variable. Test it with `echo $JAVA_HOME` in terminal.
 
-```markdown
+```bash
 export JAVA_HOME="$(/usr/libexec/java_home)"
 ```
 - Fork repository each of the repositories in the table above from the http://github.com/constantcontact/voc-utilities-for-jira and clone your fork locally.
 Create a folder in your home directory to clone each of these projects into (e.g. ~./ctct_jira_utilities).
 - If you want to pull from the github constantcontact repo and push to your fork, then edit your local repo's .git/config to have this for the [remote "origin"] section
-```markdown
+```bash
 url = git@github.roving.com:constantcontact/voc-utilities-for-jira.git
 fetch = +refs/heads/*:refs/remotes/origin/*
 pushurl = ssh://git@github.roving.com:your-user-name-here/voc-utilities-for-jira.git
@@ -47,7 +47,7 @@ push = refs/heads/*:refs/heads/*
 
 ### Remote Debugging
 - Launch local Jira in debug mode
-```markdown
+```bash
 atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
 ```
   - This will pause once the transport dt_socket listening port 5005 is broadcast, so you can connect for remote debugging from your IDE
@@ -63,7 +63,7 @@ Generating saved data in your local database that survives `atlas-clean` to seed
   - Create zip file of the test data `atlas-create-home-zip`
   - Copy zip to test resource folder `cp target/jira/generated-test-resources.zip src/test/resources`
 - Use this data in the pom.xml file
-```markdown
+```xml
 <configuration>
     <productVersion>${jira.version}</productVersion>
     <productDataVersion>${jira.version}</productDataVersion>					                                          
