@@ -20,11 +20,11 @@ The Resolution field is a Jira system field. The Resolved field is a Date/Time f
 - **Duplicate**: The problem is a duplicate of an existing issue.
 - **Incomplete**: The problem is not completely described and requires more clarity.
 - **Cannot Reproduce**: All attempts at reproducing this issue failed, or not enough information was available to reproduce the issue. Reading the code produces no clues as to why this behavior would occur. If more information appears later, please reopen the issue.
-- *Enhancement Request*: This problem is not a Defect, and a new feature request is required.
-- *FAD*: (Functions As Designed) 
-- *External Party*: Depends upon 3rd party
-- *Not Yet Implemented*: The feature is not yet ready for testing.
-- *DBA*: (Data Base Administrator) fixed the database in the environment.
+- **Enhancement Request**: This problem is not a Defect, and a new feature request is required.
+- **FAD**: (Functions As Designed) 
+- **External Party**: Depends upon 3rd party
+- **Not Yet Implemented**: The feature is not yet ready for testing.
+- **DBA**: (Data Base Administrator) fixed the database in the environment.
 
 ## VOC Issue Guidance
 
