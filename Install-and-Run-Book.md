@@ -9,6 +9,9 @@ _The **VOC Volume** plugin installs through the Jira UPM (Universal Plugin Manag
 ### Configure VOC Volume features
 See [VOC Volume Configuration](https://github.com/constantcontact/voc-utilities-for-jira/wiki/VOC-Volume-Configuration) page for prepare Jira and configure the plugin in Jira.
 ### Adding Gadgets to Dashboard
+This plugin add 3 gadgets available in a Jira Dashboard.
+1. Click **Manage Dashboards** from the Dashboards menu (or open an existing Dashboard from this menu).
+1. Click "Add Gadget" and scroll down to "VOC..." and select one of these three gadgets.
 ## Keeping Things Running
 ### Stage Instance
 ### Production Instance
