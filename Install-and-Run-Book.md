@@ -29,3 +29,4 @@ sudo rm .jira-home.lock
 su jira
 sudo /etc/init.d/jira start
 ```
+- If your new plugin fails in Jira, be sure to go back to your local development instance and [remote debug](https://github.com/constantcontact/voc-utilities-for-jira/wiki/Contributor-Setup#remote-debugging)
