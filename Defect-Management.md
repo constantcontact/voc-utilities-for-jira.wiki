@@ -29,7 +29,7 @@ errors, making an error message more friendly.
 - **None**:(default) Not specified
 
 ### Weighted Priority
-Combining Priority and Severity results in balancing the priority risk to the team and the impact to the customer.
+Combining Priority and Severity results in balancing the priority risk to the team and the impact to the customer. The combinations within the pink box are "Business Critical" weighted priority.
 ![weighted priority](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/weigted%20priority%20legend.png)
 
 ## Defect Measurements
