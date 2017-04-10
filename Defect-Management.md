@@ -62,3 +62,4 @@ of unresolved trend an a separate area.
 >4. The "Time to First Response" chart gadget illustrates the number of hours taken to respond to issues.
 
 ### VOC Volume Gadget
+VOC (Voice of the Customer) tracking are captured in JIRA Support Requests issue types and linked to Bugs (Defects) in product delivery projects. These Support Requests capture support engagement counts per type of customer engagement. The Support Request issues contain the aggregate numbers for instances of customer engagement and sentiment of how much an issue this is for the customer. This VOC Volume guidance is provided to the project team in several forms, including a sidebar banner within a Bug (Defect) report and in the VOC Volume dashboard gadget.
