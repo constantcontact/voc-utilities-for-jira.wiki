@@ -12,7 +12,20 @@ See [VOC Volume Configuration](https://github.com/constantcontact/voc-utilities-
 This plugin add 3 gadgets available in a Jira Dashboard.
 1. Click **Manage Dashboards** from the Dashboards menu (or open an existing Dashboard from this menu).
 1. Click "Add Gadget" and scroll down to "VOC..." and select one of these three gadgets.
+
 ## Keeping Things Running
-### Stage Instance
-### Production Instance
+If you are making changes to the code base and installing on your production Jira, make a copy use a copy of your production Jira instance to test on first.
 ### Troubleshooting
+- Monitor the Jira application log `tail -f atlassian-jira.log` in a terminal.
+- If there are errors after re-uploading your plugin in Jira, try uninstalling the plugin first, and installing the new one (data already created by the prior plugin should remain.
+- If you run int a problem that you locked the jira instance (JIRALockedError), follow these steps to unlock...
+```shell
+ps aux | grep jira
+kill -9 <process id>
+CD to the JIRA Home directory 
+CD /opt/atlassian/data/jira_home/
+sudo ls -al
+sudo rm .jira-home.lock
+su jira
+sudo /etc/init.d/jira start
+```
