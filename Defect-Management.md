@@ -11,6 +11,13 @@ Customer Facing and WIP (work in progress) Defects are best prevented by writing
 ## VOC Issue Guidance
 
 ### Defect Priority Classification
+Impact to the business. Priority reflects the voice of quality based on these descriptions, orthogonal to the backlog ranking given by the Product Owner. Conflicts between Priority and Rank order should prompt conversation in the team about the true impact to the business, with Rank or Priority adjusted accordingly.
+- **Blocker**: Must be the first thing we do at all costs. For bugs this usually means the issue blocks development and/or testing work, production could not run.
+- **Critical**: Key item without which the release will be deemed unsuccessful. For bugs, this is a user-facing problem likely to affect lots of customers.
+- **High**: Top item for release or bugs causing loss of function for some customer or high priority internal users.
+- **Medium**: Nice to have feature or bug with an obvious workaround.
+- **Low**: Not a big deal. Assume won't get done!
+- **None**: (default) Not Specified
 
 ### VOC Severity Classification
 Impact (or anticipated impact) to the Customer. Please review and adjust this Defect Severity Classification as appropriate
@@ -26,7 +33,7 @@ feature that is not functional in one module but the same task is easily doable 
 productivity or efficiency. It is merely an inconvenience. Example: Petty layout discrepancies, spelling/grammatical
 errors, making an error message more friendly.
 - **Enhancement**: Customer is requesting
-- **None**:(default) Not specified
+- **None**: (default) Not specified
 
 ### Weighted Priority
 Combining Priority and Severity results in balancing the priority risk to the team and the impact to the customer. The combinations within the pink box are "Business Critical" weighted priority.
