@@ -16,6 +16,7 @@ brew cask install java
 ```bash
 export JAVA_HOME="$(/usr/libexec/java_home)"
 ```
+### Fork Project :octocat:
 - Fork repository each of the repositories in the table above from the http://github.com/constantcontact/voc-utilities-for-jira and clone your fork locally.
 Create a folder in your home directory to clone each of these projects into (e.g. ~./ctct_jira_utilities).
 - If you want to pull from the github constantcontact repo and push to your fork, then edit your local repo's .git/config to have this for the [remote "origin"] section
