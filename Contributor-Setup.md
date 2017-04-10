@@ -6,7 +6,7 @@
 - If java not installed (Mac)
   - Install brew if not installed: https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project/install-the-atlassian-sdk-on-a-linux-or-mac-system
 
-```markdown
+```bash
 brew update
 brew cask install java
 ```
