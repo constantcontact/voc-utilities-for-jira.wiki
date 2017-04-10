@@ -13,6 +13,18 @@ The Defect workflow provides a minimum set of statuses that match up to workflow
 >Each of the Defect Resolutions are represented by separate transitions from "In Development" to "Ready for Test" that update the Resolution field with the transition value in a post transition function. The Resolution value is cleared for both the "Return to Development" and "Reopen" transitions with a post transition function. There is a "Change Resolution" transition in the Closed status to update Defects that are "Unresolved" (no value selected), to select a Resolution.
 
 #### Defect Resolutions
+The Resolution field is a Jira system field. The Resolved field is a Date/Time field that is updated with the last change to the Resolution field, or cleared when the Resolution field is cleared.
+- **Fixed**: A fix for this issue is checked into the tree and tested.
+- **Fixed Indirectly**: The problem no longer exists and may have been resolved by fixing another problem.
+- **NPTF**: (No Plan To Fix) The problem described is an issue which will never be fixed.
+- **Duplicate**: The problem is a duplicate of an existing issue.
+- **Incomplete**: The problem is not completely described and requires more clarity.
+- **Cannot Reproduce**: All attempts at reproducing this issue failed, or not enough information was available to reproduce the issue. Reading the code produces no clues as to why this behavior would occur. If more information appears later, please reopen the issue.
+- *Enhancement Request*: This problem is not a Defect, and a new feature request is required.
+- *FAD*: (Functions As Designed) 
+- *External Party*: Depends upon 3rd party
+- *Not Yet Implemented*: The feature is not yet ready for testing.
+- *DBA*: (Data Base Administrator) fixed the database in the environment.
 
 ## VOC Issue Guidance
 
