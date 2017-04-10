@@ -50,10 +50,13 @@ This chart illustrates the created v.s. Resolved monthly for each of (current mo
 Imagine this CTCT Created vs. Resolved aging chart as looking at an iceberg in the ocean, where the current month reported is above the surface, the 1 to 6 months horizon below the surface, and >6 month on the floor of the ocean. As defects age they move downward in the iceberg and then fall to the floor of the ocean. 
 VOC (Voice of the Customer) tracking is managed by Tier 3 Customer Operations and captured in JIRA Support Requests issue types linked to Salesforce support records. These Support Requests are also linked to Defects in projects. These Support Requests are linked to customer engagements in Salesforce.com through a custom integration called NOVO, which capture counts per type of customer engagement, and feed this information back to JIRA within 24 hours of accuracy. The Support Request issues contain the aggregate numbers for instances of customer engagement and sentiment of how much an issue this is for the customer. This VOC Volume guidance is provided to the project team in several forms, including a banner with a Defect report and in the VOC Volume gadget. Refer to the document on VOC Volume Guidance and VOC Volume Reporting for more information about this data and integration.
 
-> Several chart gadgets that come with JIRA Agile can help visualize these trends. Use a filter for your project defects in each chart gadget. * The "Average Age Chart" gadget displays the average number of days issues have been unresolved.
+```markdown
+Several chart gadgets that come with JIRA Agile can help visualize these trends. Use a filter for your project defects in each chart gadget. 
+* The "Average Age Chart" gadget displays the average number of days issues have been unresolved.
 * The "Created vs. Resolved Chart" gadget shows created and resolved lines over time, colorizing the lines and
 areas between the lines, and also provide a net sum of adds (+/).
 This chart also includes an optional line plot
 of unresolved trend an a separate area.
 *The "Resolution Time" chart gadget illustrates elapsed time between created and resolved.
 *The "Time to First Response" chart gadget illustrates the number of hours taken to respond to issues.
+```
