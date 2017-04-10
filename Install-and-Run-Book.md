@@ -7,7 +7,7 @@ _The **VOC Volume** plugin installs through the Jira UPM (Universal Plugin Manag
 1. Click "Choose File" and navigate to the locally saved .jar file and click Open, and click Upload - _The plugin will install._
 1. Click "Configure" on the plugin dialog to open the **VOC Volume Configuration** page.
 ### Configure VOC Volume features
-See [VOC Volume Configuration](https://github.com/constantcontact/voc-utilities-for-jira/wiki/VOC-Volume-Configuration) page for set up the plugin in Jira.
+See [VOC Volume Configuration](https://github.com/constantcontact/voc-utilities-for-jira/wiki/VOC-Volume-Configuration) page for prepare Jira and configure the plugin in Jira.
 ### Adding Gadgets to Dashboard
 ## Keeping Things Running
 ### Stage Instance
