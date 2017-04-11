@@ -7,6 +7,7 @@
 - Create the Text fields for the number fields in the format "<numberfield name> Label" (Adding to the Support Request field screen)
 
 | Field	| Type | Value |
+| --- | --- | --- |
 | Uservoice | Number | |
 | Uservoice Label | Text (Single) | From the Uservoice Request escalation |
 | Support Tracks | Number ||
