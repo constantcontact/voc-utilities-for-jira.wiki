@@ -10,9 +10,6 @@ Select a Priority and Severity that reflects the issue recorded. Be careful to n
 ### Defect Workflow
 Adding Validators for the Create transition in Bug (Defect) workflows will block the creation without selecting a value other than the default "None" value.
 
-### VOC Issue Guidance
-![VOC Issue Guidance](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Issue%20Guidance%20Minor.png)
-
 #### Defect Workflow Steps and Transitions
 The Defect workflow provides a minimum set of statuses that match up to workflow statuses for other issue types. These statuses appear as steps on the Kanban board (Task Board) along with other work items. You progress through the workflow by either buttons on the top of the page when viewing a defect, or by dragging and dropping the defect on the nest step in the Task Board.
 >:bulb: Each of the Defect Resolutions are represented by separate transitions from "In Development" to "Ready for Test" that update the Resolution field with the transition value in a post transition function. The Resolution value is cleared for both the "Return to Development" and "Reopen" transitions with a post transition function. There is a "Change Resolution" transition in the Closed status to update Defects that are "Unresolved" (no value selected), to select a Resolution.
@@ -30,9 +27,6 @@ The Resolution field is a Jira system field. The Resolved field is a Date/Time f
 - **External Party**: Depends upon 3rd party
 - **Not Yet Implemented**: The feature is not yet ready for testing.
 - **DBA**: (Data Base Administrator) fixed the database in the environment.
-
-## VOC Issue Guidance
-![VOC Issue Guidance](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Volume%20Banner%20Many.png)
 
 ### Defect Priority Classification
 Impact to the business. Priority reflects the voice of quality based on these descriptions, orthogonal to the backlog ranking given by the Product Owner. Conflicts between Priority and Rank order should prompt conversation in the team about the true impact to the business, with Rank or Priority adjusted accordingly.
@@ -62,6 +56,9 @@ errors, making an error message more friendly.
 ### Weighted Priority
 Combining Priority and Severity results in balancing the priority risk to the team and the impact to the customer. The combinations within the pink box are "Business Critical" weighted priority.
 ![weighted priority](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/weigted%20priority%20legend.png)
+
+### VOC Issue Guidance
+![VOC Issue Guidance](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Issue%20Guidance%20Minor.png)
 
 ## Defect Measurements
 ### Defect Counts And Trends Gadget
@@ -107,6 +104,12 @@ This chart also includes an optional line plot
 of unresolved trend an a separate area.
 >3. The "Resolution Time" chart gadget illustrates elapsed time between created and resolved.
 >4. The "Time to First Response" chart gadget illustrates the number of hours taken to respond to issues.
+
+## VOC Volume Support Request
+
+### VOC Volume Guidance
+When "VOC Volume" is enabled, there is a linked relationship between a Support Request issue and an issue in scope, the sentiment banner with populated count fields and their labels appear in the side panel. Here is an example:
+![VOC Issue Guidance](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Volume%20Banner%20Many.png)
 
 ### VOC Volume Gadget
 VOC (Voice of the Customer) tracking are captured in JIRA Support Requests issue types and linked to Bugs (Defects) in product delivery projects. These Support Requests capture support engagement counts per type of customer engagement. The Support Request issues contain the aggregate numbers for instances of customer engagement and sentiment of how much an issue this is for the customer. This VOC Volume guidance is provided to the project team in several forms, including a sidebar banner within a Bug (Defect) report and in the VOC Volume dashboard gadget.
