@@ -27,7 +27,8 @@ category in ("core applications","internal applications")
 
 ### Custom Fields
 - View all the customer stracking Number fields, and VOC Volume guidance level sentiment select field
-![Custom Fields](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Red.png)
+![Custom Fields missing](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Red.png)
+![Custom Fields present](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Green.png)
 
 ### Banner Labels
 - Tune the text that appears in the banner labels for (High, Medium, Low)
