@@ -24,6 +24,7 @@ issuetype in (Defect,Bug,Story)
 ```markdown
 category in ("core applications","internal applications")
 ```
+>:exclamation: Note: Currently the scope of the defect "charts" and "created v.s. resolved" gadgets have hard-coded **Project category** as the preceding example, requiring placing your product delivery projects in one of these categories for the Bugs (Defects) in the project to appear.
 
 ### Custom Fields
 - View all the customer stracking Number fields, and VOC Volume guidance level sentiment select field
