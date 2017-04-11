@@ -10,6 +10,9 @@ Select a Priority and Severity that reflects the issue recorded. Be careful to n
 ### Defect Workflow
 Adding Validators for the Create transition in Bug (Defect) workflows will block the creation without selecting a value other than the default "None" value.
 
+### VOC Issue Guidance
+![VOC Issue Guidance](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Issue%20Guidance%20Minor.png)
+
 #### Defect Workflow Steps and Transitions
 The Defect workflow provides a minimum set of statuses that match up to workflow statuses for other issue types. These statuses appear as steps on the Kanban board (Task Board) along with other work items. You progress through the workflow by either buttons on the top of the page when viewing a defect, or by dragging and dropping the defect on the nest step in the Task Board.
 >:bulb: Each of the Defect Resolutions are represented by separate transitions from "In Development" to "Ready for Test" that update the Resolution field with the transition value in a post transition function. The Resolution value is cleared for both the "Return to Development" and "Reopen" transitions with a post transition function. There is a "Change Resolution" transition in the Closed status to update Defects that are "Unresolved" (no value selected), to select a Resolution.
@@ -29,6 +32,7 @@ The Resolution field is a Jira system field. The Resolved field is a Date/Time f
 - **DBA**: (Data Base Administrator) fixed the database in the environment.
 
 ## VOC Issue Guidance
+![VOC Issue Guidance](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Volume%20Banner%20Many.png)
 
 ### Defect Priority Classification
 Impact to the business. Priority reflects the voice of quality based on these descriptions, orthogonal to the backlog ranking given by the Product Owner. Conflicts between Priority and Rank order should prompt conversation in the team about the true impact to the business, with Rank or Priority adjusted accordingly.
