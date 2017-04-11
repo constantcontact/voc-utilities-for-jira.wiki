@@ -3,7 +3,7 @@
 ### Support Request Issue Type
 - Create the issue type "Support Request" with the description "Customer facing issues reported from the field"
 
-### VOC
+### VOC Volume Custom Fields
 - Create the Number fields listed in the VOC Volume Configuration page (adding to Support Request field screen)
 - Create the Text fields for the number fields in the format "<numberfield name> Label" (Adding to the Support Request field screen)
 - Create the Select field (single) with the values list in the table.
@@ -22,10 +22,11 @@
 | Salesforce Label | Text (Single) | Tracked sales leads resulting in support activity |
 | VOC Volume | Select List (single) | None, High, Medium, Low |
 
-### Create the Support Request project 
-- Use the "SRQ" key
-- Add the Support Request issue type to the issue type screen for this project
-- Add the Support Request issue type to the screen scheme
+### Support Request project 
+- Create the the project "Support Request" with the description "Tracking customer issues"
+  - Use the "SRQ" key
+  - Add the Support Request issue type to the issue type screen for this project
+  - Add the Support Request issue type to the screen scheme
 
 ## VOC Volume Configuration
 Click the "**VOC Volume**" link on the System Administration "Add-on" tab to view the **VOC Volume Configuration**" page. This page visualized the required VOC number fields, "VOC Severity" custom field (option to create) and VOC Guidance web panel banner labels (checkbox to update).
