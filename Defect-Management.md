@@ -5,8 +5,10 @@ Customer Facing and WIP (work in progress) Defects are best prevented by writing
 - A **Defect** or **Bug** found during or after the related work in process completes that will survive past the work, is a regression found while testing other areas, or was found in the field. This Defect or Bug should gate a feature release if found before release. If found later in the field, it into the backlog with stories, tasks, and other technical debt. This is considered "customer facing" because it exists in or will be introduced to the field.
 
 ### Creating a new Defect
+Select a Priority and Severity that reflects the issue recorded. Be careful to not group this issue in Business Critical if it doesn't warrant it. If the VOC Volume features are enabled, then the web panel will appear in the sidebar for the issue with relevant guidance. If that guidance doesn't look right then adjust the Priority, Severity, or both accordingly.
 
 ### Defect Workflow
+Adding Validators for the Create transition in Bug (Defect) workflows will block the creation without selecting a value other than the default "None" value.
 
 #### Defect Workflow Steps and Transitions
 The Defect workflow provides a minimum set of statuses that match up to workflow statuses for other issue types. These statuses appear as steps on the Kanban board (Task Board) along with other work items. You progress through the workflow by either buttons on the top of the page when viewing a defect, or by dragging and dropping the defect on the nest step in the Task Board.
