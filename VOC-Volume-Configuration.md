@@ -1,10 +1,12 @@
 ![VOC Volume](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/voc-72.png)
 
-## Create Support Request Project
-### Set up the Support Request
-- Create the issue type "Support Request"
+### Support Request Issue Type
+- Create the issue type "Support Request" with the description "Customer facing issues reported from the field"
+
+### VOC
 - Create the Number fields listed in the VOC Volume Configuration page (adding to Support Request field screen)
 - Create the Text fields for the number fields in the format "<numberfield name> Label" (Adding to the Support Request field screen)
+- Create the Select field (single) with the values list in the table.
 
 | Field	| Type | Value |
 | --- | --- | --- |
@@ -23,6 +25,7 @@
 ### Create the Support Request project 
 - Use the "SRQ" key
 - Add the Support Request issue type to the issue type screen for this project
+- Add the Support Request issue type to the screen scheme
 
 ## VOC Volume Configuration
 Click the "**VOC Volume**" link on the System Administration "Add-on" tab to view the **VOC Volume Configuration**" page. This page visualized the required VOC number fields, "VOC Severity" custom field (option to create) and VOC Guidance web panel banner labels (checkbox to update).
