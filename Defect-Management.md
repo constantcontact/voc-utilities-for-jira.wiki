@@ -60,7 +60,8 @@ Combining Priority and Severity results in balancing the priority risk to the te
 ### VOC Issue Guidance
 Once Priority and Severity are set to a value other than "None" and the "VOC Volume" features are enabled, a VOC Issue Guidance banner will appear in the side panel. The guidance is a quality risk assessment based on a the intersection of Priority and Severity values. Here is an example...
 
-![VOC Issue Guidance](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Issue%20Guidance%20Minor.png)
+![VOC Issue Guidance - Minor](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Issue%20Guidance%20Minor.png)
+![VOC Issue Guidance - Critical](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Issue%20Guidance%20Critical.png)
 
 ## Defect Measurements
 ### Defect Counts And Trends Gadget
