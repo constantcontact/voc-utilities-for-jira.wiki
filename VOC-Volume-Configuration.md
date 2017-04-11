@@ -46,10 +46,12 @@ category in ("core applications","internal applications")
 >:exclamation: Note: Currently the scope of the defect "charts" and "created v.s. resolved" gadgets have hard-coded **Project category** as the preceding example, requiring placing your product delivery projects in one of these categories for the Bugs (Defects) in the project to appear.
 
 ### Custom Fields
-Currently the necessary custom fields need to be added manually. See the chart above for the list.
+Currently the necessary custom fields need to be added manually. See the chart above for the list. This configuration page lists the status of all the customer tracking Number fields, their respective Text label fields, and VOC Volume guidance level sentiment select field.
 
-View all the customer stracking Number fields, and VOC Volume guidance level sentiment select field
+If the fields are **not** present they will be red...
 ![Custom Fields missing](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Red.png)
+
+If all the fields are present they will be green...
 ![Custom Fields present](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20Fields%20Green.png)
 
 ### Banner Labels
