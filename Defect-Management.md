@@ -109,6 +109,7 @@ of unresolved trend an a separate area.
 
 ### VOC Volume Guidance
 When "VOC Volume" is enabled, there is a linked relationship between a Support Request issue and an issue in scope, the sentiment banner with populated count fields and their labels appear in the side panel. Here is an example:
+
 ![VOC Issue Guidance](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/VOC%20Volume%20Banner%20Many.png)
 
 ### VOC Volume Gadget
