@@ -77,7 +77,10 @@ This plugin uses memcache for the gadget rendering (see http://memcached.org). T
 - To run a local memcached server
   - install server `brew install memcached`
   - run server `/usr/local/opt/memcached/bin/memcached` (alternatively `brew services start memcached` to launch and restart at login)
+  - `ps ux | grep memcached` to see what port memcached is running on
   - test server: connect `telnet localhost 11211`, `status`, `quit`
+  - `brew services stop memcached` to stop
+  - run server with differnt port `/usr/local/opt/memcached/bin/memcached -p 11212` (default port 11211), and then specify this port in the VOC Volume administration console
 ### Memcached Client
 - Configure your server in CachePool.java getHost(final String host)
   - //TODO: externalize the host:port parameters
