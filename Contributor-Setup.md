@@ -82,6 +82,6 @@ This plugin uses memcache for the gadget rendering (see http://memcached.org). T
   - `brew services stop memcached` to stop
   - run server with differnt port `/usr/local/opt/memcached/bin/memcached -p 11212` (default port 11211), and then specify this port in the VOC Volume administration console
 ### Memcached Client
-- Configure your server in CachePool.java getHost(final String host)
-  - //TODO: externalize the host:port parameters
+- Configure your server in the VOC Volume administration configuration page
+  - //TODO: hook up toggle to memcached use on and off (on always currently)
 - If runtime error "java.lang.ClassNotFoundException: net.spy.memcached.MemcachedClient" then `atlas-clean` and `atlas-package` to reload the client into the project jar.
