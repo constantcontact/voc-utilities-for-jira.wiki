@@ -78,7 +78,7 @@ This plugin uses memcache for VOC Defect Chart gadget rendering (see http://memc
 - To run a local memcached server
   - install server `brew install memcached`
     - commands can be passed to homebrew memcached server in the configuration file "Program Arguments" array (Mac: `~/Library/LaunchAgents/homebrew.mxcl.memcached.plist`, linux: `/etc/memcached.conf`).
-  - if other than localhost, configure of pass in the CLI the server URL with the -l parameter
+  - if other than localhost, configure or pass in the server URL with the -l parameter
   - run server `/usr/local/opt/memcached/bin/memcached` (alternatively `brew services start memcached` to launch and restart at login)
   - `ps ux | grep memcached` to see what port memcached is running on
   - test server: connect `telnet localhost 11211`, `status`, `quit`
