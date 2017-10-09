@@ -72,13 +72,22 @@ Generating saved data in your local database that survives `atlas-clean` to seed
 ```
 
 ## Memcached
-This plugin uses memcache for the gadget rendering (see http://memcached.org). This requires the spymemcached client and memcache server(s) to be reachable.
+This plugin uses memcache for VOC Defect Chart gadget rendering (see http://memcached.org). This requires the spymemcached client and memcache server(s) to be reachable. There are also multiple web clients to configure and monitor your memcached server.
+
 ### Memcached Server
 - To run a local memcached server
   - install server `brew install memcached`
+    - commands can be passed to homebrew memcached server in the configuration file "Program Arguments" array (Mac: `~/Library/LaunchAgents/homebrew.mxcl.memcached.plist`, linux: `/etc/memcached.conf`).
+  - if other than localhost, configure or pass in the server URL with the -l parameter
   - run server `/usr/local/opt/memcached/bin/memcached` (alternatively `brew services start memcached` to launch and restart at login)
+  - `ps ux | grep memcached` to see what port memcached is running on
   - test server: connect `telnet localhost 11211`, `status`, `quit`
+  - `brew services stop memcached` to stop
+  - you can also run the server with a different port directly... `/usr/local/opt/memcached/bin/memcached -p 11212`
+  - if you change the port (default port 11211), then specify this port in the VOC Volume administration console
+  - if you run into cache memory errors, then you can increase the heap space with the -m parameter (default is 64)
+
 ### Memcached Client
-- Configure your server in CachePool.java getHost(final String host)
-  - //TODO: externalize the host:port parameters
+- Configure your memcached server URL and port address in the VOC Volume administration configuration page
+    - //TODO: hook up toggle to memcached use on and off (always on currently)
 - If runtime error "java.lang.ClassNotFoundException: net.spy.memcached.MemcachedClient" then `atlas-clean` and `atlas-package` to reload the client into the project jar.
