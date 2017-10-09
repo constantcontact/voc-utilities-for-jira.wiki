@@ -47,9 +47,9 @@ push = refs/heads/*:refs/heads/*
   - Note: `atlas-clean` will reset your local JIRA instance's data.
 
 ### Remote Debugging
-- Launch local Jira in debug mode
+- Launch local Jira in debug mode (JIRA 7.0.0 requires Tomcat v7)
 ```bash
-atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend
+atlas-debug --jvm-debug-port 5005 --jvm-debug-suspend -c tomcat7x
 ```
   - This will pause once the transport dt_socket listening port 5005 is broadcast, so you can connect for remote debugging from your IDE
 - In your IDE, run the Debug configuration "Remote Java Application" to listen on localhost port 5005 for your project name with a Standard (Socket Attached) connection type.
