@@ -1,1 +1,1 @@
-VOC Utilities For Jira (6.x) [wiki](https://github.com/constantcontact/voc-utilities-for-jira/wiki) by David Jellison [david@jellisons.net](mailto://david@jellisons.net)
+VOC Utilities For Jira (7.0) and (6.x) [wiki](https://github.com/constantcontact/voc-utilities-for-jira/wiki) by David Jellison [david@jellisons.net](mailto://david@jellisons.net)
