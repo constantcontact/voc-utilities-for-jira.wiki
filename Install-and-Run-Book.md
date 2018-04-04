@@ -1,7 +1,7 @@
 ## Installing The Plugin
 _The **VOC Volume** plugin installs through the Jira UPM (Universal Plugin Manager) with Systems Administration access._
 ### UPM (Universal Plugin Manager)
-1. Download [VOC Utilities v3.0.0](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/downloads/VOC-Utilities-3.0.0.jar) locally.
+1. Download (Jira 7.x) [VOC Utilities v4.0.1-Jira7](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/downloads/VOC-Utilities-4.0.1-Jira7.jar) or (Jira 6.x) [VOC Utilities v3.0.0](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/downloads/VOC-Utilities-3.0.0.jar) locally.
 1. As Jira Systems Administrator, Open the **Manage Add-ons** dialog.
 1. Click "Upload add-on" link near top right of the dialog.
 1. Click "Choose File" and navigate to the locally saved .jar file and click Open, and click Upload - _The plugin will install._
