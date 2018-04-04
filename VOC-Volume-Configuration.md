@@ -64,3 +64,10 @@ If all the fields are present they will be green...
 ![VOC Severity - Red](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Red.png)
   - After the field is created
 ![VOC Severity - Green](https://github.com/constantcontact/voc-utilities-for-jira/blob/master/wiki/img/Config%20VOC%20Severity%20Green.png)
+
+### Gadget Caching
+- Manage memcached client
+  - Click "[] Enable memcached client for VOC defect chart gadgets" to toggle cache for the calculated results per month. When enabled, each month already calculated will not be recaculated when refreshed or rerun after changing parameters in each defect gadget configuration.
+  - Server Host (defaults to "localhost") is the location where the memcached server is running. 
+  - Server Port (defaults to 11211)
+See the following section for setup details: https://github.com/constantcontact/voc-utilities-for-jira/wiki/Contributor-Setup#memcached

@@ -89,5 +89,4 @@ This plugin uses memcache for VOC Defect Chart gadget rendering (see http://memc
 
 ### Memcached Client
 - Configure your memcached server URL and port address in the VOC Volume administration configuration page
-    - //TODO: hook up toggle to memcached use on and off (always on currently)
 - If runtime error "java.lang.ClassNotFoundException: net.spy.memcached.MemcachedClient" then `atlas-clean` and `atlas-package` to reload the client into the project jar.
